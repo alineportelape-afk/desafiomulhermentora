@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desafio Mulher Mentora — Resultado Final</title>
+<style>
+  :root{
+    --sky-50:#f0f9ff; --sky-100:#e0f2fe; --sky-200:#bae6fd; --sky-300:#7dd3fc;
+    --sky-400:#38bdf8; --sky-500:#0ea5e9; --sky-600:#0284c7;
+    --navy:#0f3057; --ink:#173a5e; --gold:#d4af37; --silver:#b9c2cc; --bronze:#c67c3f;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:linear-gradient(160deg,#0f3057 0%, #0284c7 55%, #38bdf8 100%);
+    min-height:100vh; color:var(--ink); overflow-x:hidden; position:relative;
+  }
+  .confetti{
+    position:fixed; top:-10px; width:10px; height:16px; opacity:.9; z-index:0;
+    animation:fall linear infinite;
+  }
+  @keyframes fall{
+    to{ transform:translateY(110vh) rotate(360deg); }
+  }
+  header{position:relative; text-align:center; padding:56px 20px 20px; z-index:1;}
+  .badge{
+    width:72px; height:72px; border-radius:20px; margin:0 auto 18px;
+    background:linear-gradient(135deg,#ffffff,#e0f2fe);
+    display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .badge svg{width:36px;height:36px;fill:#0284c7;}
+  h1{font-size:36px; color:#fff; font-weight:800; margin:0; text-shadow:0 2px 10px rgba(0,0,0,.2);}
+  p.sub{font-size:14px; color:#e0f2fe; font-weight:700; letter-spacing:2px; text-transform:uppercase; margin-top:10px;}
+  p.thanks{max-width:520px; margin:18px auto 0; color:#f0f9ff; font-size:15px; line-height:1.6;}
+
+  main{position:relative; z-index:1; max-width:760px; margin:0 auto; padding:20px 20px 80px;}
+
+  .podium{display:flex; align-items:flex-end; justify-content:center; gap:14px; margin:40px 0 46px; padding:0 10px;}
+  .pod-col{flex:1; max-width:200px; text-align:center;}
+  .pod-avatar{
+    width:64px; height:64px; border-radius:50%; margin:0 auto 10px; display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:24px; color:#fff; border:4px solid rgba(255,255,255,.9);
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+  }
+  .pod-name{color:#fff; font-weight:800; font-size:15px; text-shadow:0 1px 6px rgba(0,0,0,.25); margin-bottom:2px;}
+  .pod-pts{color:#fff; font-weight:800; font-size:22px; text-shadow:0 1px 6px rgba(0,0,0,.25);}
+  .pod-bar{
+    border-radius:16px 16px 0 0; margin-top:14px;
+    display:flex; align-items:flex-start; justify-content:center; padding-top:14px;
+    box-shadow:0 -4px 20px rgba(0,0,0,.15);
+  }
+  .pod-crown{font-size:26px;}
+  #p1 .pod-avatar{background:linear-gradient(135deg,#fde68a,var(--gold)); width:80px; height:80px; font-size:28px;}
+  #p1 .pod-bar{background:linear-gradient(180deg,#fde68a,var(--gold)); height:150px;}
+  #p2 .pod-bar{background:linear-gradient(180deg,#e5e9ee,var(--silver)); height:110px;}
+  #p3 .pod-bar{background:linear-gradient(180deg,#e8b98a,var(--bronze)); height:88px;}
+  #p2 .pod-avatar, #p3 .pod-avatar{background:linear-gradient(135deg,#93c5fd,#38bdf8);}
+
+  .section-title{color:#fff; font-size:16px; font-weight:800; text-align:center; margin:0 0 16px; letter-spacing:.5px; text-shadow:0 1px 6px rgba(0,0,0,.2);}
+
+  .rank-item{
+    display:flex; align-items:center; gap:14px; padding:15px 18px; border-radius:18px; margin-bottom:10px;
+    background:rgba(255,255,255,.97); box-shadow:0 6px 18px rgba(0,0,0,.12);
+  }
+  .rank-pos{
+    width:32px; height:32px; border-radius:10px; display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:13px; background:var(--sky-100); color:var(--sky-600); flex-shrink:0;
+  }
+  .rank-info{flex:1; min-width:0;}
+  .rank-name{font-weight:700; font-size:14.5px; color:var(--navy);}
+  .rank-meta{font-size:11.5px; color:#7c93ab;}
+  .rank-pts{font-weight:800; font-size:18px; color:var(--sky-600); flex-shrink:0;}
+
+  .empty-state{text-align:center; padding:40px 20px; color:#e0f2fe; font-size:14px;}
+  footer{position:relative; z-index:1; text-align:center; padding:10px 20px 50px; color:#e0f2fe; font-size:13px; font-weight:600;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21 9.27l-4.5 4.38L17.8 21 12 17.77 6.2 21l1.3-7.35L3 9.27l6.1-1.01z"/></svg></div>
+  <h1>🎉 Resultado Final 🎉</h1>
+  <p class="sub">Desafio Mulher Mentora · 10 a 31 de julho</p>
+  <p class="thanks">Três semanas de constância, conteúdo e resultados de verdade. Parabéns a todas que toparam o desafio — o crescimento de vocês já é a maior vitória!</p>
+</header>
+
+<main>
+  <div class="podium" id="podium"></div>
+  <p class="section-title">Classificação completa</p>
+  <div id="rankingList"></div>
+</main>
+
+<footer>Desafio de Conteúdo Mulher Mentora · @alineportela</footer>
+
+<script>
+// confetti simples
+const colors = ['#38bdf8','#d4af37','#f472b6','#facc15','#4ade80','#fff'];
+for(let i=0;i<60;i++){
+  const c = document.createElement('div');
+  c.className='confetti';
+  c.style.left = Math.random()*100+'vw';
+  c.style.background = colors[Math.floor(Math.random()*colors.length)];
+  c.style.animationDuration = (4+Math.random()*4)+'s';
+  c.style.animationDelay = (Math.random()*5)+'s';
+  c.style.borderRadius = Math.random()>0.5 ? '50%' : '2px';
+  document.body.appendChild(c);
+}
+
+const SUPABASE_URL = "https://blzssemqphfavfykywwd.supabase.co";
+const SUPABASE_KEY = "sb_publishable_ah8jFqrh1n7Zmf767QRynw_xj1mP0LU";
+const REST = SUPABASE_URL + "/rest/v1/alunas";
+const HEADERS = { "apikey": SUPABASE_KEY, "Authorization": "Bearer " + SUPABASE_KEY };
+
+async function load(){
+  try{
+    const res = await fetch(REST + '?select=*', {headers: HEADERS});
+    const alunas = await res.json();
+    render(alunas);
+  }catch(e){
+    document.getElementById('rankingList').innerHTML = '<div class="empty-state">Não foi possível carregar o ranking agora.</div>';
+  }
+}
+
+function render(alunas){
+  const sorted = [...alunas].filter(a=>a.pontos>0 || a.posts>0 || a.depoimentos>0).sort((a,b)=>{
+    if(b.pontos !== a.pontos) return b.pontos - a.pontos;
+    if(b.depoimentos !== a.depoimentos) return b.depoimentos - a.depoimentos;
+    const at = (a.history&&a.history.length) ? Math.min(...a.history.map(h=>h.ts)) : Infinity;
+    const bt = (b.history&&b.history.length) ? Math.min(...b.history.map(h=>h.ts)) : Infinity;
+    return at - bt;
+  });
+
+  const top3 = sorted.slice(0,3);
+  const order = [1,0,2]; // 2º, 1º, 3º na tela (podio)
+  const podEl = document.getElementById('podium');
+  const ids = ['p2','p1','p3'];
+  const crowns = ['🥈','👑','🥉'];
+  podEl.innerHTML = order.map((idx,i)=>{
+    const a = top3[idx];
+    if(!a) return `<div class="pod-col" id="${ids[i]}"></div>`;
+    return `
+      <div class="pod-col" id="${ids[i]}">
+        <div class="pod-crown">${crowns[i]}</div>
+        <div class="pod-avatar">${a.nome.charAt(0)}</div>
+        <div class="pod-name">${a.nome}</div>
+        <div class="pod-pts">${a.pontos}</div>
+        <div class="pod-bar"></div>
+      </div>`;
+  }).join('');
+
+  const el = document.getElementById('rankingList');
+  el.innerHTML = sorted.map((a,i)=>`
+    <div class="rank-item">
+      <div class="rank-pos">${i+1}</div>
+      <div class="rank-info">
+        <div class="rank-name">${a.nome}</div>
+        <div class="rank-meta">${a.posts} posts · ${a.depoimentos} depoimentos</div>
+      </div>
+      <div class="rank-pts">${a.pontos}</div>
+    </div>
+  `).join('') || '<div class="empty-state">Ninguém pontuou ainda</div>';
+}
+
+load();
+</script>
+</body>
+</html>
